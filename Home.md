@@ -1,1 +1,1 @@
-Welcome to the BungeeWarped wiki!
+This Plugin is currently in Development.
